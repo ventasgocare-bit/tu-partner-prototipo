@@ -31,4 +31,5 @@ La cinta de clientes muestra el logo arriba y el nombre en chico abajo.
 
 - El cargo de cada persona del equipo (por ahora solo está el de Andrés).
 - La dirección de la oficina.
+- El archivo original del logo (AI, SVG o PDF). El de la página está redibujado en vector a partir del logo del sitio y conviene reemplazarlo por el original.
 - Confirmar el correo, el teléfono y el horario de contacto.

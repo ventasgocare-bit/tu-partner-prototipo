@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 192 650 650">
+  <!-- Isotipo Tu Partner Contador, redibujado en vector a partir del logo del sitio. Reemplazar por el archivo original cuando llegue. -->
+  <defs>
+    <clipPath id="ring"><path clip-rule="evenodd" d="M512 289a228 228 0 1 1 0 456a228 228 0 1 1 0-456Z M386 654C326 540 392 360 636 378C660 500 566 676 386 654Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#ring)">
+    <rect x="270" y="280" width="500" height="480" fill="#FFFFFF"/>
+    <path d="M200 280H439C462 340 468 392 440 450L400 600C405 652 440 702 482 760H200Z" fill="#FFFFFF"/>
+  </g>
+  <circle cx="783" cy="348" r="48" fill="#FFFFFF"/>
+  <circle cx="237" cy="648" r="42" fill="#FFFFFF"/>
+</svg>
