@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Recreación aproximada del isotipo (dos medias lunas + dos puntos). Reemplazar por el archivo original. -->
+  <path d="M30 12 C17 13 9 24 12 37 C14 46 21 52 29 53 C22 47 19 38 21 29 C23 21 27 15 30 12 Z" fill="#3D6FE0"/>
+  <path d="M33 52 C46 51 54 40 51 27 C49 18 42 12 34 11 C41 17 44 26 42 35 C40 43 36 49 33 52 Z" fill="#EF7A3A"/>
+  <circle cx="52" cy="11" r="4.2" fill="#EF7A3A"/>
+  <circle cx="11" cy="51" r="3.4" fill="#3D6FE0"/>
+</svg>
