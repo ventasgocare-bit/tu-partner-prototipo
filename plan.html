@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan para Tu Partner Contador</title>
+<link rel="icon" href="assets/logo.svg?v=20261222c">
+<link rel="stylesheet" href="plan.css?v=20261222c">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<main id="deck">
+
+  <section class="s cover on" aria-label="Portada">
+    <div class="cover-t">
+      <p class="brand"><img src="assets/logo.svg?v=20261222c" alt="" width="34" height="34">Tu Partner Contador</p>
+      <h1>Que le escriban las empresas que usted sí quiere atender.</h1>
+      <p class="lead">Un plan de página web, anuncios y videos, explicado en simple.</p>
+      <button class="btn" data-next>Comenzar</button>
+    </div>
+    <img class="cover-i" src="assets/img/santiago.webp?v=20261222c" alt="">
+  </section>
+
+  <section class="s" aria-label="La idea">
+    <div class="in">
+      <h2>Un anuncio directo a WhatsApp trae a cualquiera. Una encuesta corta deja pasar a los que le sirven.</h2>
+      <div class="flows" aria-hidden="true">
+        <div class="flow"><b>Directo a WhatsApp</b><div class="pipe" data-pipe="all"></div><span class="end">Usted responde a todos</span></div>
+        <div class="flow good"><b>Con encuesta</b><div class="pipe" data-pipe="filter"><i class="gate"><span>Encuesta</span></i></div><span class="end">Usted habla con los que calzan</span></div>
+      </div>
+      <p class="key"><i class="d o"></i>Empresa que le interesa<i class="d"></i>Consulta que no calza</p>
+    </div>
+  </section>
+
+  <section class="s" aria-label="La encuesta">
+    <div class="in try">
+      <div class="try-t">
+        <h2>Pruébela usted.</h2>
+        <p class="lead">Alguien está mirando Instagram, le aparece este anuncio y responde tres preguntas. Son de ejemplo: las definimos con usted.</p>
+        <div class="rules">
+          <label>Me interesan empresas que venden al mes
+            <select id="r-min"><option value="0">cualquier monto</option><option value="1">más de 10 millones</option><option value="2" selected>más de 30 millones</option></select>
+          </label>
+          <label class="chk"><input type="checkbox" id="r-one"> También acepto trámites puntuales</label>
+        </div>
+        <div class="inbox" id="inbox" aria-live="polite"></div>
+      </div>
+      <div class="phone"><div class="scr" id="survey"></div></div>
+    </div>
+  </section>
+
+  <section class="s dark" aria-label="La página">
+    <div class="in web">
+      <div>
+        <h2>Antes de escribirle, lo van a buscar.</h2>
+        <p class="lead">La página nueva muestra una firma seria: qué hacen, quiénes son y cómo agendar.</p>
+        <a class="btn" href="index.html" target="_blank" rel="noopener">Abrir la demo</a>
+      </div>
+      <a class="shot" href="index.html" target="_blank" rel="noopener"><img src="assets/img/demo.jpg?v=20261222c" alt="Demo de la página nueva" width="1366" height="860"></a>
+    </div>
+  </section>
+
+  <section class="s" aria-label="Los anuncios">
+    <div class="in ads">
+      <div>
+        <h2>Cada anuncio hace un trabajo distinto.</h2>
+        <div class="ad-list" id="ads"></div>
+      </div>
+      <div class="phone"><div class="scr" id="ad-scr"></div></div>
+    </div>
+  </section>
+
+  <section class="s dark" aria-label="Los videos">
+    <div class="in vids">
+      <div class="reel"><img src="assets/img/reunion-trabajo.webp?v=20261222c" alt=""><p id="cap"></p></div>
+      <div>
+        <h2>Videos cortos donde usted responde lo que un dueño se pregunta.</h2>
+        <p class="lead">No son anuncios. Sirven para que lo conozcan y le tengan confianza antes de hablar con usted. Estas son ideas para partir.</p>
+        <div class="topics" id="topics"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" aria-label="El mes de trabajo">
+    <div class="in month">
+      <div class="month-h">
+        <h2>Cómo se ve un mes de trabajo.</h2>
+        <div class="tog" id="tog"><button data-p="0" aria-pressed="true">Para partir</button><button data-p="1" aria-pressed="false">Completo</button></div>
+      </div>
+      <table id="plan"></table>
+      <p class="note">Cantidades de partida, para conversarlas con usted. Lo que se invierte en publicidad se paga aparte, directo a Meta.</p>
+    </div>
+  </section>
+
+  <section class="s last" aria-label="Para partir">
+    <div class="in end-s">
+      <div>
+        <h2>¿Cuántos clientes nuevos puede atender bien al mes?</h2>
+        <div class="step"><button id="less" aria-label="Menos">−</button><output id="n">3</output><button id="more" aria-label="Más">+</button></div>
+        <p class="lead" id="n-t"></p>
+      </div>
+      <div class="need">
+        <h3>Para partir necesitamos de usted</h3>
+        <ul>
+          <li>Contarnos cómo es su mejor cliente</li>
+          <li>Fotos del equipo y de la oficina</li>
+          <li>Logos de los clientes que podamos mostrar</li>
+          <li>Un rato para grabar los primeros videos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+<nav class="bar" aria-label="Presentación">
+  <button id="prev" aria-label="Anterior">←</button>
+  <div class="prog" id="prog"></div>
+  <button id="next" aria-label="Siguiente">→</button>
+</nav>
+<script defer src="plan.js?v=20261222c"></script>
+</body>
+</html>
