@@ -103,10 +103,17 @@ h3{font-size:21px}
 .topics button{display:block;width:100%;text-align:left;padding:12px 0;min-height:44px;border-bottom:1px solid rgba(255,255,255,.18);color:#C3CAD7}
 .topics [aria-pressed=true]{color:#fff;font-weight:700}
 
+.year{display:grid;grid-template-columns:5fr 4fr 3fr;gap:4px;margin-top:40px}
+.year button{text-align:left;padding:18px 18px 20px;background:#DDE2EB;color:var(--ink-2)}
+.year button:hover{background:#CFD6E3}
+.year b,.year span{display:block}.year b{font-size:21px;line-height:1.2;color:var(--ink)}.year span{font-size:16px;margin-top:4px}
+.year [aria-pressed=true],.year [aria-pressed=true] b{background:var(--ink);color:#fff}
+.sea-t{margin-top:30px;min-height:104px}
+.sea-t p{font-size:27px;line-height:1.25;font-weight:700;max-width:34ch;text-wrap:balance}
+.sea-t span{display:block;margin-top:10px;color:var(--btn);font-weight:700}
+.dark .note{color:#C3CAD7}
+
 .month-h{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.tog{display:flex;border:1.5px solid var(--ink)}
-.tog button{padding:11px 22px}
-.tog [aria-pressed=true]{background:var(--ink);color:#fff;font-weight:700}
 table{width:100%;border-collapse:collapse;margin-top:30px}
 th,td{text-align:left;padding:15px 20px 15px 0;border-bottom:1px solid var(--line);vertical-align:baseline;font-weight:500}
 th{font-weight:700;width:27%}
@@ -132,6 +139,7 @@ td:last-child{color:var(--ink-2)}
   .try,.ads,.web,.vids,.end-s{grid-template-columns:minmax(0,1fr);gap:32px}
   .flow{grid-template-columns:1fr;gap:10px}
   .pipe{height:72px}
+  .year{grid-template-columns:1fr}.year button{padding:13px 16px}.sea-t p{font-size:22px}
   .web .shot{order:-1}
   .reel{height:340px;width:220px}
   table,tbody,tr,th,td{display:block;width:auto!important;padding:0;border:0}

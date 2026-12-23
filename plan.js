@@ -51,7 +51,7 @@ safe(function(){
   ],a=[],box=$('#survey'),inb=$('#inbox');
   function inbox(){
     inb.className='inbox';
-    if(a.length<Q.length){inb.innerHTML='<b>Lo que le llega a usted</b><p>Responda la encuesta en el teléfono para verlo.</p>';return}
+    if(a.length<Q.length){inb.innerHTML='<b>Lo que le llega a usted</b><p>Responda las preguntas en el teléfono para verlo.</p>';return}
     var ok=a[0]>=+$('#r-min').value&&a[1]===0&&(a[2]!==2||$('#r-one').checked);
     inb.classList.add(ok?'yes':'no');
     inb.innerHTML=ok?'<b>Este sí: le llega el contacto</b><p>'+Q[0][1][a[0]]+' al mes. '+(a[2]===0?'Quiere contabilidad mensual.':a[2]===1?'Quiere cambiar de contador.':'Necesita un trámite puntual.')+' Usted ya sabe con quién va a hablar.</p>'
@@ -68,7 +68,7 @@ safe(function(){
         box.querySelector('.re').onclick=function(){a=[];draw()};
       }
     }else{
-      box.innerHTML=post('¿Su contador le avisa antes de abril?','Responder 3 preguntas','Contabilidad, impuestos y remuneraciones para empresas.');
+      box.innerHTML=post('¿Su contador le avisa antes de abril?','Responder preguntas','Contabilidad, impuestos y remuneraciones para empresas.');
       box.querySelector('.p-b').onclick=function(){draw.start=true;draw()};
     }
     inbox();
@@ -88,11 +88,19 @@ function pick(box,items,render,show){
 /* anuncios */
 safe(function(){
   pick($('#ads'),[
-    ['Un video que explica','Usted cuenta en un minuto qué hace la firma y a quién ayuda. El que se interesa, entra a la página.',['Su empresa vende. ¿Sabe cuánto gana?','Ver más','Andrés Cabrera explica cómo trabaja la firma.',1]],
-    ['Una encuesta','Tres preguntas sin salir de Instagram. Así sabemos si es una empresa para usted.',['¿Su contador le avisa antes de abril?','Responder 3 preguntas','Toma menos de un minuto.']],
-    ['Un mensaje a WhatsApp','Para el que ya está decidido y quiere hablar altiro.',['¿Quiere cambiar de contador? Conversemos.','Enviar mensaje','Primera consulta de 15 minutos, sin costo.']],
-    ['Un recordatorio','Lo ven solo personas que ya visitaron su página o vieron un video. Ya lo conocen, así que cuesta menos que vuelvan.',['¿Sigue buscando quién le lleve la contabilidad?','Agendar reunión','Conozca al equipo que trabajaría con su empresa.',1]]
+    ['Mensaje a WhatsApp','Contacto directo. Un clic abre la conversación. Trae más volumen y más consultas exploratorias.',['¿Quiere cambiar de contador? Conversemos.','Enviar mensaje','Contabilidad, impuestos y remuneraciones para empresas.']],
+    ['Formulario de interés','Contacto filtrado. La persona responde 3 o 4 preguntas dentro del anuncio. Llegan menos, pero ya se sabe si calzan.',['¿Su contador le avisa antes de abril?','Responder preguntas','Cuéntenos de su empresa sin salir de Instagram.']],
+    ['Video de presentación','Contacto convencido. Son 2 a 4 minutos donde usted explica qué resuelve y cómo trabaja. Quien lo ve y escribe ya confía en la firma.',['Su empresa vende. ¿Sabe cuánto gana?','Ver más','Andrés Cabrera explica cómo trabaja la firma.',1]]
   ],function(t){return '<b>'+t[0]+'</b><span>'+t[1]+'</span>'},function(t){$('#ad-scr').innerHTML=post.apply(null,t[2])});
+});
+
+/* temporadas */
+safe(function(){
+  pick($('#year'),[
+    ['Declaración','Diciembre a abril','Declarar lo más ordenado posible y optimizar con lo que hay.','Partimos en esta temporada.'],
+    ['Cambio de contador','Mayo a agosto','Para quienes no quedaron conformes y buscan un cambio.',''],
+    ['Cierre de año','Septiembre a noviembre','Anticiparse: cerrar y planificar el año a tiempo.','']
+  ],function(t){return '<b>'+t[0]+'</b><span>'+t[1]+'</span>'},function(t){$('#sea').innerHTML='<p>'+t[2]+'</p>'+(t[3]?'<span>'+t[3]+'</span>':'')});
 });
 
 /* videos */
@@ -108,23 +116,21 @@ safe(function(){
 /* mes */
 safe(function(){
   var R=[
-    ['Página web','Página nueva','Página nueva','Se publica antes de mostrar anuncios'],
-    ['Anuncios','2 al mes','4 al mes',['Video y encuesta','Video, encuesta, WhatsApp y recordatorio']],
-    ['Videos cortos','2 al mes','4 al mes','Se graban juntos, en una sola visita'],
-    ['Revisión de anuncios','Cada semana','Cada semana','Se deja lo que funciona y se apaga lo que no'],
-    ['Reunión con usted','1 al mes','1 al mes','Cuántos llegaron, cuántos calzaron y qué cambiamos']
+    ['Jornadas de grabación','1 a 2 al mes','En la oficina, con equipo propio. El primer mes son 2'],
+    ['Piezas para anuncios','4 a 6 al mes','Con guion y edición incluidos'],
+    ['Publicaciones','4 al mes','Para Instagram y Facebook'],
+    ['Video de presentación','1 por temporada','Se graba antes de que empiece cada una'],
+    ['Comunidad','Todo el mes','Respondemos comentarios y mensajes'],
+    ['Página web','Página nueva','Con mantenimiento mensual'],
+    ['Reporte','1 al mes','Cuántas empresas escribieron, cuánto costó cada una, cuántas calzaban y qué se ajusta']
   ];
-  function show(p){
-    $('#plan').innerHTML='<tbody>'+R.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td>'+r[1+p]+'</td><td>'+(Array.isArray(r[3])?r[3][p]:r[3])+'</td></tr>'}).join('')+'</tbody>';
-    $$('#tog button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.p===p)});
-  }
-  $$('#tog button').forEach(function(b){b.onclick=function(){show(+b.dataset.p)}});show(0);
+  $('#plan').innerHTML='<tbody>'+R.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>'}).join('')+'</tbody>';
 });
 
 /* cupos */
 safe(function(){
   var n=3;
-  function set(v){n=Math.max(1,Math.min(15,v));$('#n').textContent=n;$('#n-t').textContent='Planificamos los anuncios para '+(n===1?'un cliente nuevo':n+' clientes nuevos')+' al mes. Si se le llena la agenda, los pausamos.'}
+  function set(v){n=Math.max(1,Math.min(15,v));$('#n').textContent=n;$('#n-t').textContent='Con ese número ajustamos los anuncios y cuánto filtramos.'}
   $('#less').onclick=function(){set(n-1)};$('#more').onclick=function(){set(n+1)};set(3);
 });
 })();

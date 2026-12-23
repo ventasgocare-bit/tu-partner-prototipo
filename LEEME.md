@@ -3,7 +3,6 @@
 Es un prototipo para presentarle al profesor Andrés Cabrera. No es la página final.
 
 - **Página:** `index.html`
-- **Propuesta** (mapa del sitio, hoja de ruta y hallazgos): `propuesta.html`
 
 ## Qué pedirle al profesor
 
